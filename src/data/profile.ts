@@ -1,0 +1,25 @@
+export const profile = {
+  name: "Slimane Mahi",
+  shortName: "SM",
+  role: "Data Analyst & Forecasting Specialist",
+  targetRoles: ["Junior Data Analyst", "Junior Data Scientist"],
+  eyebrow: "Open to Junior Data Analyst roles · Alger, DZ · Remote-friendly",
+  tagline:
+    "I turn messy operational data into decisions. Master's candidate in Stochastic Modeling & Operations Research at USTHB, with hands-on pharma manufacturing and inventory analytics using SQL, Python and Power BI.",
+  location: "Alger, Algeria",
+  timezone: "GMT+1",
+  email: "sliamnemahi100@gmail.com",
+  phoneDisplay: "0556 97 00 45",
+  phoneLink: "+213556970045",
+  github: "https://github.com/REPLACE-ME-github-username",
+  linkedin: "https://www.linkedin.com/in/REPLACE-ME-linkedin-username",
+  resumePath: "/resume/Slimane-Mahi-CV.pdf",
+  responseNote: "I reply within 24 hours.",
+  siteUrl: "https://REPLACE-ME-domain.example",
+  heroMetrics: [
+    { value: 2, suffix: "", label: "Real-world analytics roles" },
+    { value: 12, suffix: "+", label: "Dashboards and pipelines shipped" },
+    { value: 85, suffix: "%", label: "Manual reporting time removed" },
+    { value: 3, suffix: "", label: "Languages (Arabic, English, French)" },
+  ],
+} as const;
