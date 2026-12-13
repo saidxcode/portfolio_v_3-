@@ -1,6 +1,10 @@
+# Electricity forecasting with real measurements
+
+[Open the project, data, benchmark and FastAPI service](electricity/) · 158 Portuguese meters · 365 held-out days in 2014.
+
 # Data analytics | Five reproducible case studies
 
-All records are synthetic (seed 73). No employer or research records are included. Results illustrate methods and do not estimate real performance.
+All records in the five demos below are synthetic (seed 73). No employer or research records are included. Results illustrate methods and do not estimate real performance.
 
 | Question | Files | Finding |
 |---|---|---|
