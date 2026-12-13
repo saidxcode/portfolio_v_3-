@@ -3,5 +3,3 @@ Churn test AUC: 0.802
 3 counters, mean wait (min): 16.27
 4 counters, mean wait (min): 2.28
 5 counters, mean wait (min): 0.57
-AR(8) MAE (MW): 2.748
-PAR MAE (MW): 2.526
